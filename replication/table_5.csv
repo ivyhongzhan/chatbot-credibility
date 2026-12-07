@@ -1,0 +1,6 @@
+Evaluation,Median MAE / RMSE,Mean MAE / RMSE,Text MAE / RMSE
+GPT fivefold,1.431 / 1.892,1.509 / 1.831,1.374 / 1.670
+GPT held condition,1.431 / 1.892,1.571 / 1.926,1.454 / 1.798
+ELIZA fivefold,0.907 / 1.649,1.117 / 1.383,1.117 / 1.391
+ELIZA held condition,0.907 / 1.649,1.114 / 1.380,1.133 / 1.401
+MIcha fivefold,0.717 / 1.065,0.813 / 1.020,0.830 / 1.042

@@ -1,0 +1,4 @@
+Group,N,Mean (SD),"Median [Q1, Q3]",Rating counts from low to high,"User messages, mean","User words, mean"
+GPT-3,160,4.52 (1.84),"5 [4, 6]","18, 13, 6, 30, 36, 38, 19",21.2,207.1
+ELIZA,150,1.91 (1.38),"1 [1, 2]","92, 21, 9, 18, 8, 1, 1",40.2,219.3
+MIcha,120,3.68 (1.02),"4 [3, 4]","5, 10, 27, 54, 24",12.0,129.5

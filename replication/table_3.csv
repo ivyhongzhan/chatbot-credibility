@@ -1,0 +1,6 @@
+Evaluation,N,Training median MAE,TF-IDF Ridge MAE,Improvement [95% interval],Spearman ρ
+GPT-3 fivefold,160,1.431,1.374,"+0.057 [-0.049, +0.165]",0.453
+GPT-3 held condition,160,1.431,1.454,"-0.022 [-0.126, +0.083]",0.222
+ELIZA fivefold,150,0.907,1.117,"-0.211 [-0.353, -0.070]",0.065
+ELIZA held condition,150,0.907,1.133,"-0.226 [-0.377, -0.082]",0.087
+MIcha fivefold,120,0.717,0.830,"-0.114 [-0.173, -0.058]",-0.141
